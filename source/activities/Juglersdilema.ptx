@@ -1,0 +1,167 @@
+<worksheet>
+  <title>The Jugler's Dilema</title>
+
+  <!-- Optional introduction -->
+  <objectives>
+    <ul>
+        <li>
+            <p>
+                Use square root functions in a real world context to model a situation.
+            </p>
+        </li>
+        
+    </ul>
+  </objectives>
+<introduction>
+    <p>
+       Juggling is not the most practical of  skills,  but its  various  forms have  been entertaining  audiences  as  far back     as the ancient Egyptians, Greeks, and Romans.  Juggling implements are called props.  These can be beanbags,  clubs,  knives,  chainsaws,  or  anything  the  juggler  can  imagine.   Your instructor prefers  three  tennis  balls,  but can juggle clubs and four tennis balls even while riding a 6 foot unicycle.
+    </p>
+    <p>
+      If you toss a ball h foot straight up, it will return to your hand after approximately <m>T(h)=0.5\sqrt{h}</m> seconds. This
+leads to the <q>juggler's dilemma.</q>  The more balls you juggle, the higher you  have  to toss    them.
+ 
+    </p>
+</introduction>
+<question>
+    Sketch a graph of this function.
+</question>
+
+<question>
+    <introduction>
+    <p>Compute <m>T(1), T(3)</m>, and <m>T^{-1}(2)</m>.  Use a sentence to explain what these mean.</p></introduction>
+</question>
+<question>
+    <introduction>
+    <p>Create a table of values for this  function:</p></introduction>
+    <table>
+        <tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+            <row header="yes">
+                <cell><m>h</m></cell>
+                <cell><m>\quad T(h)\quad</m></cell>
+                <cell><m>h</m></cell>
+                <cell><m>\quad T(h)\quad</m></cell>
+                <cell><m>h</m></cell>
+                <cell><m>\quad T(h)\quad</m></cell>
+                <cell><m>h</m></cell>
+                <cell><m>\quad T(h)\quad</m></cell>
+            </row>
+
+<row>
+                <cell><m>1</m></cell>
+                <cell> </cell>
+                <cell><m>9</m></cell>
+                <cell><m></m></cell>
+                <cell><m>17</m></cell>
+                <cell><m> </m></cell><cell><m>25</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+<row>
+                <cell><m>2</m></cell>
+                <cell> </cell>
+                <cell><m>10</m></cell>
+                <cell><m></m></cell>
+                <cell><m>18</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>26</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+            <row>
+                <cell><m>3</m></cell>
+                <cell> </cell>
+                <cell><m>11</m></cell>
+                <cell><m></m></cell>
+                <cell><m>19</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>27</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+ <row>
+                <cell><m>4</m></cell>
+                <cell> </cell>
+                <cell><m>12</m></cell>
+                <cell><m></m></cell>
+                <cell><m>20</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>28</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+<row>
+                <cell><m>5</m></cell>
+                <cell> </cell>
+                <cell><m>13</m></cell>
+                <cell><m></m></cell>
+                <cell><m>21</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>29</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+            <row>
+                <cell><m>6</m></cell>
+                <cell> </cell>
+                <cell><m>14</m></cell>
+                <cell><m></m></cell>
+                <cell><m>22</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>30</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+<row>
+                <cell><m>7</m></cell>
+                <cell> </cell>
+                <cell><m>15</m></cell>
+                <cell><m></m></cell>
+                <cell><m>23</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>31</m></cell>
+                <cell><m> </m></cell>
+            </row>
+
+            <row>
+                <cell><m>8</m></cell>
+                <cell> </cell>
+                <cell><m>16</m></cell>
+                <cell><m></m></cell>
+                <cell><m>24</m></cell>
+                <cell><m> </m></cell>
+                <cell><m>32</m></cell>
+                <cell><m> </m></cell>
+            </row>
+            </tabular>
+    </table>
+</question>
+<question>
+    <introduction>
+        <p>
+            How much time do you gain by changing the height from 1 foot to 2 feet? From 2 feet to 4 feet?
+        </p>
+    </introduction>
+</question>
+<question>
+    <introduction>
+        <p>
+            Does doubling the height mean doubling the time?  If not, use the table you created to figure out how   much higher do you have to toss a prop to double the time?
+        </p>
+    </introduction>
+</question>
+
+<question>
+    <introduction>
+        <p>
+            high must you toss a ball for it to spend 2 seconds in the air? 3 seconds? 4 seconds?
+        </p>
+    </introduction>
+</question>
+<question>
+    <introduction>
+        <p>
+            you throw an object straight up with a velocity of v in feet per second the maximum height it reaches is <m>\displaystyle{\frac{v^2}{64}}</m>. A professional baseball player can throw a baseball at 100 miles an hour. What is the maximum height a person can throw a prop?   At this maximum, how long until the ball would return to you?<hint>There are 5280 feet in one mile.</hint>
+        </p>
+    </introduction>
+</question>
+  </worksheet>
