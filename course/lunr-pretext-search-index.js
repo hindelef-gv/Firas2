@@ -1288,6 +1288,87 @@ var ptx_lunr_docs = [
   "body": "  Without using a graphing calculator, pin the vertex, graph the function, and state the domain and range for each of the following radical functions.                               "
 },
 {
+  "id": "activities-17",
+  "level": "1",
+  "url": "activities-17.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "The Jugler’s Dilema",
+  "body": " The Jugler's Dilema      Use square root functions in a real world context to model a situation.      Juggling is not the most practical of skills, but its various forms have been entertaining audiences as far back as the ancient Egyptians, Greeks, and Romans. Juggling implements are called props. These can be beanbags, clubs, knives, chainsaws, or anything the juggler can imagine. Your instructor prefers three tennis balls, but can juggle clubs and four tennis balls even while riding a 6 foot unicycle.  If you toss a ball h foot straight up, it will return to your hand after approximately seconds. This leads to the juggler's dilemma. The more balls you juggle, the higher you have to toss them.   Sketch a graph of this function.    Compute , and . Use a sentence to explain what these mean.     Create a table of values for this function:                                                                                                          How much time do you gain by changing the height from 1 foot to 2 feet? From 2 feet to 4 feet?      Does doubling the height mean doubling the time? If not, use the table you created to figure out how much higher do you have to toss a prop to double the time?      high must you toss a ball for it to spend 2 seconds in the air? 3 seconds? 4 seconds?      you throw an object straight up with a velocity of v in feet per second the maximum height it reaches is . A professional baseball player can throw a baseball at 100 miles an hour. What is the maximum height a person can throw a prop? At this maximum, how long until the ball would return to you? There are 5280 feet in one mile.     "
+},
+{
+  "id": "activities-17-2",
+  "level": "2",
+  "url": "activities-17.html#activities-17-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Use square root functions in a real world context to model a situation.    "
+},
+{
+  "id": "activities-17-4",
+  "level": "2",
+  "url": "activities-17.html#activities-17-4",
+  "type": "Question",
+  "number": "91",
+  "title": "",
+  "body": "Sketch a graph of this function. "
+},
+{
+  "id": "activities-17-5",
+  "level": "2",
+  "url": "activities-17.html#activities-17-5",
+  "type": "Question",
+  "number": "92",
+  "title": "",
+  "body": "  Compute , and . Use a sentence to explain what these mean.  "
+},
+{
+  "id": "activities-17-6",
+  "level": "2",
+  "url": "activities-17.html#activities-17-6",
+  "type": "Question",
+  "number": "93",
+  "title": "",
+  "body": "  Create a table of values for this function:                                                                                                       "
+},
+{
+  "id": "activities-17-7",
+  "level": "2",
+  "url": "activities-17.html#activities-17-7",
+  "type": "Question",
+  "number": "95",
+  "title": "",
+  "body": "  How much time do you gain by changing the height from 1 foot to 2 feet? From 2 feet to 4 feet?   "
+},
+{
+  "id": "activities-17-8",
+  "level": "2",
+  "url": "activities-17.html#activities-17-8",
+  "type": "Question",
+  "number": "96",
+  "title": "",
+  "body": "  Does doubling the height mean doubling the time? If not, use the table you created to figure out how much higher do you have to toss a prop to double the time?   "
+},
+{
+  "id": "activities-17-9",
+  "level": "2",
+  "url": "activities-17.html#activities-17-9",
+  "type": "Question",
+  "number": "97",
+  "title": "",
+  "body": "  high must you toss a ball for it to spend 2 seconds in the air? 3 seconds? 4 seconds?   "
+},
+{
+  "id": "activities-17-10",
+  "level": "2",
+  "url": "activities-17.html#activities-17-10",
+  "type": "Question",
+  "number": "98",
+  "title": "",
+  "body": "  you throw an object straight up with a velocity of v in feet per second the maximum height it reaches is . A professional baseball player can throw a baseball at 100 miles an hour. What is the maximum height a person can throw a prop? At this maximum, how long until the ball would return to you? There are 5280 feet in one mile.    "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
@@ -1319,7 +1400,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-3",
   "type": "Definition",
-  "number": "91",
+  "number": "99",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1328,7 +1409,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-4",
   "type": "Definition",
-  "number": "92",
+  "number": "100",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1337,7 +1418,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-5",
   "type": "Definition",
-  "number": "93",
+  "number": "101",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1373,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-3",
   "type": "Definition",
-  "number": "94",
+  "number": "102",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1382,7 +1463,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-4",
   "type": "Definition",
-  "number": "95",
+  "number": "103",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1391,7 +1472,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-5",
   "type": "Definition",
-  "number": "96",
+  "number": "104",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1427,7 +1508,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-3",
   "type": "Definition",
-  "number": "97",
+  "number": "105",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1436,7 +1517,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-4",
   "type": "Definition",
-  "number": "98",
+  "number": "106",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1445,7 +1526,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-5",
   "type": "Definition",
-  "number": "99",
+  "number": "107",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1481,7 +1562,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-3",
   "type": "Definition",
-  "number": "100",
+  "number": "108",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1490,7 +1571,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-4",
   "type": "Definition",
-  "number": "101",
+  "number": "109",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1499,7 +1580,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-5",
   "type": "Definition",
-  "number": "102",
+  "number": "110",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1553,7 +1634,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-5",
   "type": "Table",
-  "number": "103",
+  "number": "111",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1562,7 +1643,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-6",
   "type": "Table",
-  "number": "107",
+  "number": "115",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1913,7 +1994,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-15.html#LTss-15-3-1-2",
   "type": "Table",
-  "number": "111",
+  "number": "119",
   "title": "",
   "body": "       5  52    6  71    7  83    9  76    10  55    "
 },
@@ -1985,7 +2066,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-16.html#LTss-16-3-1-2",
   "type": "Table",
-  "number": "112",
+  "number": "120",
   "title": "",
   "body": "       5  51    6  71    7  83    9  76    10  54    "
 },
@@ -2057,7 +2138,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-17.html#LTss-17-3-1-2",
   "type": "Table",
-  "number": "113",
+  "number": "121",
   "title": "",
   "body": "       5  50    6  71    7  83    9  76    10  55    "
 },
@@ -2129,7 +2210,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-18.html#LTss-18-3-1-2",
   "type": "Table",
-  "number": "114",
+  "number": "122",
   "title": "",
   "body": "       5  49    6  71    7  83    9  76    10  56    "
 },
