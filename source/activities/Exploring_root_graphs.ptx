@@ -1,0 +1,248 @@
+<worksheet>
+  <title>Exploring graphs of Square root functions</title>
+
+  <!-- Optional introduction -->
+  <objectives>
+    <ul>
+        <li>
+            <p>
+                Explore the parameters effect on the shape of square root function graphs.
+            </p>
+        </li>
+    </ul>
+  </objectives>
+  
+  
+
+  <!-- Exercises start here. -->
+  <exercise><introduction>
+    <p>
+      Go to the following <url href="https://www.desmos.com/calculator/4kkwsfaj9k">Desmos sheet</url> , use the sliders to fill the table below.
+    </p>
+    <figure>
+
+  <interactive desmos="4kkwsfaj9k" width="90%" aspect="3:2">
+    <shortdescription>An interactive Desmos graph.</shortdescription>
+    <description>
+      <p>An interactive Desmos graph.</p>
+    </description>
+  </interactive>
+</figure>
+  </introduction>
+   
+      <table>
+        
+        <tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+      <row header="yes">
+                <cell><m>a</m>
+                </cell>
+                <cell><m>h</m></cell>
+                <cell><m>k</m></cell>
+                <cell>Equation </cell>
+                <cell>Graph of function</cell>
+                <cell>Concavity</cell>
+                <cell>Vertex</cell>
+                <cell>Domain</cell>
+                <cell>Range</cell>
+            </row>
+
+<row>
+  <cell>1</cell>
+  <cell>0</cell>
+  <cell>0</cell>
+  <cell><m>y=1\sqrt{x-0}+0</m></cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell>Down</cell>
+  <cell><m>(0,0)</m></cell>
+  <cell><m>[0,\infty)</m> or 
+   <m>x\gt 0</m></cell>
+  <cell><m>[0,\infty)</m> or <m>y\gt 0</m></cell>
+</row>
+
+<row>
+  <cell><m>\frac{1}{2}</m></cell>
+  <cell>2</cell>
+  <cell>0</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>3</cell>
+  <cell>1</cell>
+  <cell>0</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+  <row>
+  <cell>-1</cell>
+  <cell>3</cell>
+  <cell>0</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>-8</cell>
+  <cell>4</cell>
+  <cell>-1</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>1</cell>
+  <cell>3</cell>
+  <cell>2</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell><m>\frac{1}{2}</m></cell>
+  <cell>3</cell>
+  <cell>2</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>1</cell>
+  <cell>-3</cell>
+  <cell>-2</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell><m>-\frac{1}{4}</m></cell>
+  <cell>-3</cell>
+  <cell>-2</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>3</cell>
+  <cell>5</cell>
+  <cell>-4</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+
+<row>
+  <cell>3</cell>
+  <cell>-2</cell>
+  <cell>1</cell>
+  <cell> </cell>
+  <cell><m>\newline\newline\newline</m></cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+  <cell> </cell>
+</row>
+        </tabular>
+      </table>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>
+        For the radical function <m>y=a\sqrt{x-h}+k</m>, describe the effect of each parameter on the graph of the function.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          	Describe the connection between the value of <m>a</m> and the graph of the function.  
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+            	Describe the connection between the value of <m>h</m> and the graph of the function.  
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+            	Describe the connection between the value of <m>k</m> and the graph of the function.  
+        </p>
+      </statement>
+    </task>
+  </exercise>
+  <exercise>
+    <introduction>
+      <p>
+        Without using a graphing calculator, pin the vertex, graph the function, and state the domain and range for each of the following radical functions.
+      </p>
+    </introduction>
+    <task>
+      <statement>
+        <p>
+          	<m>y=2\sqrt{x-2}</m>
+        </p>
+      </statement>
+    </task>
+    <task>
+      <statement>
+        <p>
+            	<m>y=4\sqrt{x-3}+4</m>  
+        </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+            	<m>y=\frac{-1}{100}\sqrt{x}+3</m>          </p>
+      </statement>
+    </task>
+
+    <task>
+      <statement>
+        <p>
+            	<m>y=-3\sqrt{x-2}-2</m>          </p>
+      </statement>
+    </task>
+  </exercise>
+</worksheet>
