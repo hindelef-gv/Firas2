@@ -1243,6 +1243,51 @@ var ptx_lunr_docs = [
   "body": "  Determine when the national debt per capita is $10,000. First write an equation you need to solve to answer this question, solve it in Desmos,then write a sentence to summarize your answer.   "
 },
 {
+  "id": "activities-16",
+  "level": "1",
+  "url": "activities-16.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Exploring graphs of Square root functions",
+  "body": " Exploring graphs of Square root functions      Explore the parameters effect on the shape of square root function graphs.       Go to the following Desmos sheet , use the sliders to fill the table below.             Equation  Graph of function  Concavity  Vertex  Domain  Range    1  0  0    Down   or  or     2  0               3  1  0               -1  3  0               -8  4  -1               1  3  2                3  2               1  -3  -2                -3  -2               3  5  -4               3  -2  1                   For the radical function , describe the effect of each parameter on the graph of the function.     Describe the connection between the value of and the graph of the function.      Describe the connection between the value of and the graph of the function.      Describe the connection between the value of and the graph of the function.       Without using a graphing calculator, pin the vertex, graph the function, and state the domain and range for each of the following radical functions.                                "
+},
+{
+  "id": "activities-16-2",
+  "level": "2",
+  "url": "activities-16.html#activities-16-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Explore the parameters effect on the shape of square root function graphs.    "
+},
+{
+  "id": "activities-16-3",
+  "level": "2",
+  "url": "activities-16.html#activities-16-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": " Go to the following Desmos sheet , use the sliders to fill the table below.             Equation  Graph of function  Concavity  Vertex  Domain  Range    1  0  0    Down   or  or     2  0               3  1  0               -1  3  0               -8  4  -1               1  3  2                3  2               1  -3  -2                -3  -2               3  5  -4               3  -2  1                "
+},
+{
+  "id": "activities-16-4",
+  "level": "2",
+  "url": "activities-16.html#activities-16-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  For the radical function , describe the effect of each parameter on the graph of the function.     Describe the connection between the value of and the graph of the function.      Describe the connection between the value of and the graph of the function.      Describe the connection between the value of and the graph of the function.    "
+},
+{
+  "id": "activities-16-5",
+  "level": "2",
+  "url": "activities-16.html#activities-16-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  Without using a graphing calculator, pin the vertex, graph the function, and state the domain and range for each of the following radical functions.                               "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
@@ -1274,7 +1319,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-3",
   "type": "Definition",
-  "number": "89",
+  "number": "91",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1283,7 +1328,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-4",
   "type": "Definition",
-  "number": "90",
+  "number": "92",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1292,7 +1337,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-5",
   "type": "Definition",
-  "number": "91",
+  "number": "93",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1328,7 +1373,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-3",
   "type": "Definition",
-  "number": "92",
+  "number": "94",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1337,7 +1382,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-4",
   "type": "Definition",
-  "number": "93",
+  "number": "95",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1346,7 +1391,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-5",
   "type": "Definition",
-  "number": "94",
+  "number": "96",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1382,7 +1427,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-3",
   "type": "Definition",
-  "number": "95",
+  "number": "97",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1391,7 +1436,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-4",
   "type": "Definition",
-  "number": "96",
+  "number": "98",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1400,7 +1445,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-5",
   "type": "Definition",
-  "number": "97",
+  "number": "99",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1436,7 +1481,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-3",
   "type": "Definition",
-  "number": "98",
+  "number": "100",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1445,7 +1490,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-4",
   "type": "Definition",
-  "number": "99",
+  "number": "101",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1454,7 +1499,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-5",
   "type": "Definition",
-  "number": "100",
+  "number": "102",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1508,7 +1553,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-5",
   "type": "Table",
-  "number": "101",
+  "number": "103",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1517,7 +1562,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-6",
   "type": "Table",
-  "number": "105",
+  "number": "107",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1868,7 +1913,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-15.html#LTss-15-3-1-2",
   "type": "Table",
-  "number": "109",
+  "number": "111",
   "title": "",
   "body": "       5  52    6  71    7  83    9  76    10  55    "
 },
@@ -1940,7 +1985,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-16.html#LTss-16-3-1-2",
   "type": "Table",
-  "number": "110",
+  "number": "112",
   "title": "",
   "body": "       5  51    6  71    7  83    9  76    10  54    "
 },
@@ -2012,7 +2057,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-17.html#LTss-17-3-1-2",
   "type": "Table",
-  "number": "111",
+  "number": "113",
   "title": "",
   "body": "       5  50    6  71    7  83    9  76    10  55    "
 },
@@ -2084,7 +2129,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-18.html#LTss-18-3-1-2",
   "type": "Table",
-  "number": "112",
+  "number": "114",
   "title": "",
   "body": "       5  49    6  71    7  83    9  76    10  56    "
 },
