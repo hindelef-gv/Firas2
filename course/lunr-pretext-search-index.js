@@ -1369,6 +1369,51 @@ var ptx_lunr_docs = [
   "body": "  you throw an object straight up with a velocity of v in feet per second the maximum height it reaches is . A professional baseball player can throw a baseball at 100 miles an hour. What is the maximum height a person can throw a prop? At this maximum, how long until the ball would return to you? There are 5280 feet in one mile.    "
 },
 {
+  "id": "activities-18",
+  "level": "1",
+  "url": "activities-18.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "The Jugler’s Dilema",
+  "body": " The Jugler's Dilema      Use square root functions in a real world context to model a situation.      What is allometry ? Google it!     In a study of basilisk lizards, a biologist found that there were several relationships between the body mass of the lizard and different characteristics of its body. One such relationship is given in the table.      Body Mass  Leg Length                                         In Desmos, produce a well-labeled graph of the data. Also graph the function , where is the body mass in grams and is the leg length in meters.      How well does the model fit the data?      Estimate the leg length of a basilisk lizard that weighs 50 grams. Include units on your answer.      Estimate the mass of a lizard that has a leg length of 0.03 meters. Include units on your answer.       Heavier birds have larger wings with more surface area than do lighter birds. For some species of birds, this relationship can be modeled by , where is the weight of the bird in kilograms, with , and is the surface area of the wings in square meters.     Find and interpret your result in a complete sentence.      What weight corresponds to a surface area of 0.25 square meters? Include units on your answer.       The rate at which an animal's heart beats varies with its weight. Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses. The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).     Weight  Pulse rate                            Create a well-labeled plot of the data in Desmos.      In Desmos, type , (and click the Log Mode box) to find the radical function of best fit. Write it down here.      Calculate the pulse rates of a 60-pound dog and a 2-ton whale.     "
+},
+{
+  "id": "activities-18-2",
+  "level": "2",
+  "url": "activities-18.html#activities-18-2",
+  "type": "Objectives",
+  "number": "",
+  "title": "",
+  "body": "   Use square root functions in a real world context to model a situation.    "
+},
+{
+  "id": "activities-18-4",
+  "level": "2",
+  "url": "activities-18.html#activities-18-4",
+  "type": "Question",
+  "number": "99",
+  "title": "",
+  "body": "  In a study of basilisk lizards, a biologist found that there were several relationships between the body mass of the lizard and different characteristics of its body. One such relationship is given in the table.      Body Mass  Leg Length                                         In Desmos, produce a well-labeled graph of the data. Also graph the function , where is the body mass in grams and is the leg length in meters.      How well does the model fit the data?      Estimate the leg length of a basilisk lizard that weighs 50 grams. Include units on your answer.      Estimate the mass of a lizard that has a leg length of 0.03 meters. Include units on your answer.    "
+},
+{
+  "id": "activities-18-5",
+  "level": "2",
+  "url": "activities-18.html#activities-18-5",
+  "type": "Question",
+  "number": "101",
+  "title": "",
+  "body": "  Heavier birds have larger wings with more surface area than do lighter birds. For some species of birds, this relationship can be modeled by , where is the weight of the bird in kilograms, with , and is the surface area of the wings in square meters.     Find and interpret your result in a complete sentence.      What weight corresponds to a surface area of 0.25 square meters? Include units on your answer.    "
+},
+{
+  "id": "activities-18-6",
+  "level": "2",
+  "url": "activities-18.html#activities-18-6",
+  "type": "Question",
+  "number": "102",
+  "title": "",
+  "body": "  The rate at which an animal's heart beats varies with its weight. Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses. The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).     Weight  Pulse rate                            Create a well-labeled plot of the data in Desmos.      In Desmos, type , (and click the Log Mode box) to find the radical function of best fit. Write it down here.      Calculate the pulse rates of a 60-pound dog and a 2-ton whale.    "
+},
+{
   "id": "handouts",
   "level": "1",
   "url": "handouts.html",
@@ -1400,7 +1445,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-3",
   "type": "Definition",
-  "number": "99",
+  "number": "104",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1409,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-4",
   "type": "Definition",
-  "number": "100",
+  "number": "105",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1418,7 +1463,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-5",
   "type": "Definition",
-  "number": "101",
+  "number": "106",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1454,7 +1499,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-3",
   "type": "Definition",
-  "number": "102",
+  "number": "107",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1463,7 +1508,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-4",
   "type": "Definition",
-  "number": "103",
+  "number": "108",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1472,7 +1517,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-5",
   "type": "Definition",
-  "number": "104",
+  "number": "109",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1508,7 +1553,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-3",
   "type": "Definition",
-  "number": "105",
+  "number": "110",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1517,7 +1562,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-4",
   "type": "Definition",
-  "number": "106",
+  "number": "111",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1526,7 +1571,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-5",
   "type": "Definition",
-  "number": "107",
+  "number": "112",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1562,7 +1607,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-3",
   "type": "Definition",
-  "number": "108",
+  "number": "113",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1571,7 +1616,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-4",
   "type": "Definition",
-  "number": "109",
+  "number": "114",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1580,7 +1625,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-5",
   "type": "Definition",
-  "number": "110",
+  "number": "115",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1634,7 +1679,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-5",
   "type": "Table",
-  "number": "111",
+  "number": "116",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1643,7 +1688,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-6",
   "type": "Table",
-  "number": "115",
+  "number": "120",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1994,7 +2039,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-15.html#LTss-15-3-1-2",
   "type": "Table",
-  "number": "119",
+  "number": "124",
   "title": "",
   "body": "       5  52    6  71    7  83    9  76    10  55    "
 },
@@ -2066,7 +2111,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-16.html#LTss-16-3-1-2",
   "type": "Table",
-  "number": "120",
+  "number": "125",
   "title": "",
   "body": "       5  51    6  71    7  83    9  76    10  54    "
 },
@@ -2138,7 +2183,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-17.html#LTss-17-3-1-2",
   "type": "Table",
-  "number": "121",
+  "number": "126",
   "title": "",
   "body": "       5  50    6  71    7  83    9  76    10  55    "
 },
@@ -2210,7 +2255,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-18.html#LTss-18-3-1-2",
   "type": "Table",
-  "number": "122",
+  "number": "127",
   "title": "",
   "body": "       5  49    6  71    7  83    9  76    10  56    "
 },
