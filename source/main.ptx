@@ -64,6 +64,7 @@
 <xi:include href="./activities/PartyExpence.ptx"/>
 <xi:include href="./activities/Exploring_root_graphs.ptx"/>
 <xi:include href="./activities/Juglersdilema.ptx"/>
+<xi:include href="./activities/Allometry.ptx"/>
       <!-- Add more xi:include files here to include them in the main course -->
     </chapter>
 

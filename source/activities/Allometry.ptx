@@ -1,0 +1,192 @@
+<worksheet>
+  <title>The Jugler's Dilema</title>
+
+  <!-- Optional introduction -->
+  <objectives>
+    <ul>
+        <li>
+            <p>
+                Use square root functions in a real world context to model a situation.
+            </p>
+        </li>
+        
+    </ul>
+  </objectives>
+<introduction>
+    <p>
+       What is <alert>allometry</alert>?  Google it! 
+    </p>
+</introduction>
+<question>
+    <introduction>
+        <p>
+           In a study of basilisk lizards, a biologist found that there were several relationships between the body mass of the lizard and different characteristics of its body.  One such relationship is given in the table. 
+        </p>
+        <sidebyside>
+            <table>
+                <tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+                    <row header="yes">
+                        <cell>Body Mass <m>(g)</m></cell>
+                        <cell>Leg Length <m>(mm)</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>2.5</m></cell>
+                        <cell><m>0.022</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>15</m></cell>
+                        <cell><m>0.041</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>34.9</m></cell>
+                        <cell><m>0.054</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>41.7</m></cell>
+                        <cell><m>0.057</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>72.1</m></cell>
+                        <cell><m>0.069</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>90.3</m></cell>
+                        <cell><m>0.074</m></cell>
+                    </row>
+
+  <row>
+                        <cell><m>140.6</m></cell>
+                        <cell><m>0.086</m></cell>
+                    </row>
+
+                     <row>
+                        <cell><m>164.2</m></cell>
+                        <cell><m>0.090</m></cell>
+                    </row>
+                </tabular>
+            </table>
+        </sidebyside>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+               In Desmos, produce a well-labeled graph of the data.  Also graph the function <m>\displaystyle{L(m)=0.0165\sqrt[3]{m}}</m>, where <m>m</m> is the body mass in grams and <m>L</m> is the leg length in meters.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                How well does the model fit the data?
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Estimate the leg length of a basilisk lizard that weighs 50 grams.  Include units on your answer.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Estimate the mass of a lizard that has a leg length of 0.03 meters.  Include units on your answer.
+            </p>
+        </statement>
+    </task>
+</question>
+<question>
+    <introduction>
+        <p>
+          Heavier birds have larger wings with more surface area than do lighter birds.  For some species of birds, this relationship can be modeled by <m>\displaystyle{S(w)=0.2w^{\frac{2}{3}}}</m>,  	where <m>w</m> is the weight of the bird in kilograms, with <m>0.1\le w\le 5</m>, and <m>S</m> is the surface area of the wings in square meters. 
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+                Find <m>S(0.5)</m> and interpret your result in a complete sentence.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                What weight corresponds to a surface area of 0.25 square meters?  Include units on your answer.
+            </p>
+        </statement>
+    </task>
+</question>
+<question>
+    <introduction>
+        <p>
+          The rate at which an animal's heart beats varies with its weight.  Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses.  The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).
+        </p>
+          <table>
+                <tabular halign="center" top="minor" left="minor" right="minor" bottom="minor">
+                    <row header="yes">
+                        <cell>Weight <m>(lb)</m></cell>
+                        <cell>Pulse rate <m>(bpm)</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>40</m></cell>
+                        <cell><m>140</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>150</m></cell>
+                        <cell><m>72</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>400</m></cell>
+                        <cell><m>44</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>1000</m></cell>
+                        <cell><m>28</m></cell>
+                    </row>
+
+                    <row>
+                        <cell><m>2000</m></cell>
+                        <cell><m>20</m></cell>
+                    </row>
+
+                   
+
+ 
+                </tabular>
+            </table>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+              Create a well-labeled plot of the data in Desmos. 
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+              In Desmos, type <m>y_1\sim a\cdot x_1^b</m>, (and click the Log Mode box) to find the radical function of best fit.  Write it down here.
+            </p>
+        </statement>
+        </task>
+        <task>
+            <statement>
+                <p>
+                  Calculate the pulse rates of a 60-pound dog and a 2-ton whale. 
+                </p>
+            </statement>
+        </task>
+</question>
+  </worksheet>
+  
