@@ -126,6 +126,35 @@
 <question>
     <introduction>
         <p>
+           Alllmetry can be applied to height-weight relationships for humans.  The average weight in pounds for men and women can sometimes be estimated by <m>f(x)=a\cdot x^1.7</m>, where <m>x</m> is a person's height in inches and a is a constant determined by the sex of the individual 
+        </p>
+    </introduction>
+    <task>
+        <statement>
+            <p>
+               If the average weight of a 68-inch-tall man is 152 pounds, find the <m>a-</m>value for men. 
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                Find the average weight of a man who is six feet two inches tall.  Write your answer in a complete sentence.
+            </p>
+        </statement>
+    </task>
+    <task>
+        <statement>
+            <p>
+                If the average weight of a 68-inch-tall woman is 137 pounds, find the average weight of a 70-inch-tall woman.  Write your answer in a complete sentence.
+            </p>
+        </statement>
+    </task>
+</question>
+
+<question>
+    <introduction>
+        <p>
           The rate at which an animal's heart beats varies with its weight.  Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses.  The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).
         </p>
           <table>
