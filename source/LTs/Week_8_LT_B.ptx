@@ -18,19 +18,19 @@
 <exercise workspace="0.5in">
        <introduction>
         <p>
-          To convert a temperature from Fahrenheit to Kelvin, you can follow the following steps:
+          To convert a temperature from Fahrenheit to Pythagorean :
           <ul>
             <li>
               <p>
-                Subtract 32,              </p>
+                Subtract 5,              </p>
             </li>
             <li>
               <p>
-                Multiply the result by 5/9,              </p>
+                Multiply the result by 7,              </p>
             </li>
             <li>
               <p>
-                Add 273.15 to the result.              </p>
+                Add 100 to the result.              </p>
             </li> 
           </ul>
         </p>

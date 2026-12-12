@@ -1,0 +1,528 @@
+ 
+<worksheet>
+
+     <title>Final Checkpoint_D</title>
+      
+       
+<introduction>
+    <p>
+      Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use Desmos. You may not use AI to solve any of the problems in their entirety.  
+    </p>
+
+
+<table>
+   <title>Grades for each learning target</title>
+   
+   
+    <tabular top="major" bottom="major" left="major" right="major">
+
+        <row header="yes" >
+            <cell>Learning Target number</cell><cell>Grade</cell>
+        </row>
+        <row>
+            <cell>LT1: [Functions] </cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT2: [Functions] </cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT3:  [Linear]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT4: [Linear]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT5: [Linear]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT6: [Linear]</cell><cell></cell>
+        </row> 
+        <row>
+            <cell>LT7: [Linear]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT8: [Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT9:[Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT10: [Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT11: [Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT12: [Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT13: [Exponential]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT14: [Quadratic]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT15: [Quadratic]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT16: [Quadratic]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT17: [Quadratic]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT18: [Radical]</cell><cell></cell>
+        </row>
+        <row>
+            <cell>LT19: [Radical]</cell><cell></cell>
+        </row>
+    </tabular>
+</table>
+  </introduction>
+<exercise > 
+      <introduction>
+        <p>Maddy and Eli are canoeing down a river.  At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.
+        </p>
+      </introduction>   
+    <task workspace="0.5cm"> 
+        <statement>
+            <p>
+                [LT2] What two things are being related in this story?
+            </p>
+        </statement>
+        
+    </task>
+    <task workspace="0.5cm">
+        <statement> 
+            <p>
+                [LT2] Which variable is the dependent variable?
+            </p>
+        </statement>
+        
+    </task>
+    <task workspace="1.5cm">
+        <statement>
+            <p>
+                [LT1] Sketch the graph of the story.  Be sure to label your axes with the appropriate definitions.
+            </p>
+        </statement>
+    </task>
+   </exercise>
+<exercise>
+      <introduction>
+        <p> The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions <m>\displaystyle{R(t) = 2.5t + 8.2}</m>, and <m>C(t) = 1.3t + 5.4</m>, where <m>R(t)</m> represents the revenue for goods sold in millions of dollars and <m>C(t)</m> represents the costs of selling those goods in millions of dollars t years since 1985.
+        </p>
+      </introduction>
+      <task workspace="1.0cm">
+        <statement>
+            <p>
+               [LT3] Find a new function that will give the gross profit <m>P (t)</m> of Acme. 
+            </p>
+        </statement>
+      </task>
+      <task workspace="0.5cm">
+        <statement>
+            <p>
+               [LT3] What is the slope of <m>P (t)</m>? and what does that number mean in this context?
+            </p>
+        </statement>
+      </task>
+      <task  workspace="0.5cm">
+        <statement>
+            <p>
+                [LT4] What year can we expect a profit of 5 million dollars?
+            </p>
+        </statement>
+      </task>
+   </exercise>
+
+
+
+   <exercise>
+
+
+      <introduction>
+        <p>[LT5] Sketch a line through the points <m>(-5,0), (0,3)</m>, and <m>(5,6)</m>.
+        </p>
+
+      </introduction>
+      <task  workspace="1.0cm">
+        <statement>
+            <p>
+                Find the slope of the line.
+            </p>
+        </statement>
+      </task>
+       <task workspace="0.5cm">
+        <statement>
+            <p>
+                Find the equation of the line in the slope-intercept form.
+            </p>
+        </statement>
+      </task>
+       <task workspace="0.5cm">
+        <statement>
+            <p>
+                Find the equation of the line in the point-slope form.
+            </p>
+        </statement>
+      </task>
+       <task workspace="1.0cm">
+        <statement>
+            <p>
+                Find a point on the line where the x-coordinate is 10.
+            </p>
+        </statement>
+      </task>
+       <task workspace="1.0cm">
+        <statement>
+            <p>
+                Find a point on the line where the y-coordinate is <m>-216</m>.
+            </p>
+        </statement>
+      </task>
+   </exercise>
+   <exercise>
+    <introduction>
+        <p>
+            [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.
+        </p>
+    </introduction>
+    <task workspace="1.0cm">
+        <statement>
+            <p>
+                Write a function for the total cost of renting a truck from <alert>each</alert> company in terms of the number of days and the number of miles driven.
+            </p>
+        </statement>
+    </task>
+        <task workspace="0.5cm">
+            <statement>
+                <p>
+                    Determine how many miles can be driven for a given total cost from each company to be the same
+                </p>
+            </statement>
+        </task>
+        <task workspace="0.5cm">
+            <statement>
+                <p>
+                    If your 200 miles move can be completed in one day, which company would be cheaper?
+                </p>
+            </statement>
+        </task>
+   </exercise>
+
+   <exercise >
+       <introduction>
+        <p>
+          [LT 7] To convert a temperature from Fahrenheit to Pythagorean :
+          <ul>
+            <li>
+              <p>
+                Subtract 5,              </p>
+            </li>
+            <li>
+              <p>
+                Multiply the result by 4,              </p>
+            </li>
+            <li>
+              <p>
+                Add 150 to the result.              </p>
+            </li> 
+          </ul>
+        </p>
+        
+        
+       </introduction> 
+       <task workspace="1.0cm">
+          <p>
+            Write a function that converts a temperature from Fahrenheit to Pythagorean.
+          </p>
+        </task>
+        <task workspace="2.0cm">
+          <statement>
+            <p>
+              Use your function to convert the following temperatures from Fahrenheit to Pythagorean: <m>\displaystyle{F = 35, 70, 110, 210}</m>.
+            </p>
+          </statement>
+        </task>
+        <task workspace="1.0cm">
+          <statement>
+            <p>
+              Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.
+            </p>
+          </statement>
+        </task>
+    </exercise>
+<exercise>
+    <introduction>
+    <p>[LT8] Finish the table below assuming a <alert>linear</alert> model
+    </p>
+    <table>
+        
+       <tabular top="major" bottom="major" left="major" right="major">
+                <row header="yes">
+                    <cell><m>\quad\quad\quad x\quad\quad\quad</m></cell>
+                    <cell><m>\quad\quad\quad y\quad\quad\quad</m></cell>
+                </row>
+            <row>
+                <cell><md>1</md></cell>
+                <cell><md>4</md></cell>
+            </row>
+            <row>
+                <cell><md>2</md></cell>
+                <cell><md>7</md></cell>
+            </row>
+
+            <row>
+                <cell><md>3</md></cell>
+                <cell><md></md></cell>
+            </row>
+            <row>
+                <cell><md>4</md></cell>
+                <cell><md></md></cell>
+            </row>
+            <row>
+                <cell><md>20</md></cell>
+                <cell><md></md></cell>
+            </row>
+        </tabular>
+    </table>
+     </introduction>
+     <task>
+        <statement>
+            <p>
+                Complete the table by finding the missing <m>y-</m>values assuming a linear relationship between <m>x</m> and <m>y</m>.
+            </p>
+        </statement>
+     </task>
+     <task workspace="1.0cm">
+        <statement>
+            <p>
+                Determine the linear equation that relates <m>x</m> and <m>y</m> based on the completed table.
+            </p>
+        </statement>
+     </task>
+     <task workspace="1.0cm">
+        <statement>
+            <p>
+                Write a story that can be modeled by the linear equation\table you determined. OR create a pattern that fits the linear equation.
+            </p>
+        </statement>
+     </task>
+</exercise>
+
+
+<exercise >
+ <introduction>
+    <p>
+       [LT 9, 10] A bacteria dish starts with 14 bacteria. With optimal temperature, the number of bacteria doubles every 2 hours.
+    </p>
+</introduction>
+    
+                 <task workspace="1.0cm">
+            <p>
+                What type of function would best model the bacteria growth over time?
+            </p>
+        
+    </task>
+                 <task  workspace="1.0cm">
+      
+            <p>
+                Make a table showing the number of bacteria in the dish over time. Use integer values of time <m>t</m> and population <m>P(t)</m>. Include four time points (rows).
+            </p>
+       
+    </task >
+                 <task workspace="1.0cm">
+   
+        <p>
+            Write an exponential function that models the number of bacteria in the dish over time. Use the form <m>P(t) = a \cdot b^{t/c}</m>.
+        </p>
+   
+</task>
+                 <task workspace="1.5cm">
+   
+        <p>
+            Explain the meaning of the parameters <m>a,b,c</m> in your exponential function in the context of the fish farm.
+        </p>
+   
+</task>
+                 <task workspace="2.5cm">
+        <statement>
+            <p>
+                Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. <alert>Show your algebra</alert>
+            </p>
+        </statement>
+       </task>
+ </exercise>
+
+
+<exercise>
+    <introduction>
+    <p>
+       [LT 11, 12]  The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.
+    </p>
+</introduction>
+    <task  workspace="1.0cm">
+    <statement>
+        <p>
+            Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time <m>t</m> and population <m>Q(t)</m>. Include four time points (rows).
+        </p>
+    </statement>
+</task>
+
+<task  workspace="1.0cm">
+    <statement>
+        <p>
+           Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.
+        </p>
+    </statement>
+</task>
+<task  workspace="1.0cm">
+    <statement>
+        <p>
+            After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.
+        </p>
+    </statement>
+</task>
+</exercise>
+
+
+
+
+<exercise workspace="3.0cm">
+       <introduction>
+        <p>
+          [LT 13] A newborn received a <m>$55,000</m> gift from her grandparents.  The money was invested in a mutual fund that earns <m>11.5\%</m> interest compounded monthly.  How long will it take for the investment to grow to <m>$150,000</m>? <alert>Show all your algebra work</alert>.
+        </p>
+       </introduction> 
+       
+    </exercise>
+
+      <exercise>
+      <introduction>
+    <sidebyside widths="75% 15%" valign="middle">
+        <p>
+            A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time <m>t</m>  in seconds and the height of the football above the ground <m>H(t)</m> in feet.
+        
+        </p>
+        <table>
+            
+            <tabular top="major" bottom="major" left="major" right="major">
+                <row header="yes">
+                    <cell><m>t</m></cell>
+                    <cell><m>H(t)</m></cell>
+                </row>
+                <row>
+                    <cell>0</cell>
+                    <cell>1</cell>
+                </row>
+                <row>
+                    <cell>1</cell>
+                    <cell>36</cell>
+                </row>
+                <row>
+                    <cell>1.5</cell>
+                    <cell>51</cell>
+                </row>
+                <row>
+                    <cell>3</cell>
+                    <cell>84</cell>
+                </row>
+                <row>
+                    <cell>6</cell>
+                    <cell>96</cell>
+                </row>
+
+                    <row>
+                    <cell>7</cell>
+                    <cell>84</cell>
+                </row>
+
+                    <row>
+                    <cell>9</cell>
+                    <cell>38</cell>
+                </row>
+            </tabular>
+        
+        </table>
+</sidebyside>
+    </introduction>
+    
+<task workspace="1.0cm">
+   
+        <p>
+           [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the <alert>Standard form, Vertex form, and Factored form.</alert>
+        </p>
+    </task>
+
+     <task workspace="1.0cm">
+            <p>
+                [LT14] Use either one of the equations you obtained from the quadratic regression to calculate <m>f(3)</m>, and write a sentence to explain what this value means in the context of the problem.
+            </p>     
+    </task>
+    
+    <task workspace="1.0cm">
+            <p>[LT15] Use your graph to identify and explain the meaning of the <m>x-</m>intercepts, <m>y-</m>intercepts. Write a sentence to explain what each intercept  mean in this context.
+            </p>
+    </task>
+
+    
+
+   
+
+    <task workspace="1.0cm">
+            <p>
+                [LT16] At what times is the football at a height of 50 feet? <alert>Show all your algebra work</alert>.
+            </p>
+    </task>
+<task workspace="1.0cm">
+            <p>
+                [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.
+            </p>
+      </task>
+
+      </exercise>
+      <exercise>
+        	<introduction><p>[LT 18] The formula for relating the distance to the horizon and your height is <m>d=\sqrt{66h}</m>, where <m>d</m> is the distance to the horizon in miles, and <m>h</m> is your height in feet. Round your answers to the nearest tenth of a mile or   foot. <alert>Show all your algebra work</alert>.</p></introduction>
+            <task workspace="1.5cm">
+<p>
+    You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles.  How far is it to the horizon?
+</p>
+</task>
+<task workspace="1.5cm">
+    <statement>
+        <p>
+            We are building a lighthouse. How tall should it be to be visible from 25 miles away?
+        </p>
+    </statement>
+</task>
+      </exercise>
+
+      <exercise>
+        <introduction><p>[LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $24,000. Assume that you and your roommate attend the party so that at least two people attend the party.</p></introduction>
+      <task workspace="1.0cm">
+        <statement>
+            <p>
+                Find a model for the per person cost <m>C</m>
+ for this party if <m>x</m>
+ people attend the party.
+            </p>
+        </statement>
+      </task>
+      <task workspace="1.0cm">
+        <statement>
+            <p>
+                What is the cost per person if 225 people attend? Round to the nearest hundredth.
+            </p>
+        </statement>
+      </task>
+      <task>
+        <statement>
+            <p>
+                What is a reasonable domain <alert>and</alert> range for this model? Write a sentence to explain meaning of the domain and range in this context.
+            </p>
+        </statement>
+      </task>
+      </exercise>
+
+</worksheet> 
