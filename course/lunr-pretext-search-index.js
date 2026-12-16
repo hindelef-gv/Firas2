@@ -1375,7 +1375,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Alometry Examples",
-  "body": " Alometry Examples      Use square root functions in a real world context to model a situation.      What is allometry ? Google it!     In a study of basilisk lizards, a biologist found that there were several relationships between the body mass of the lizard and different characteristics of its body. One such relationship is given in the table.      Body Mass  Leg Length                                         In Desmos, produce a well-labeled graph of the data. Also graph the function , where is the body mass in grams and is the leg length in meters.      How well does the model fit the data?      Estimate the leg length of a basilisk lizard that weighs 50 grams. Include units on your answer.      Estimate the mass of a lizard that has a leg length of 0.03 meters. Include units on your answer.       Heavier birds have larger wings with more surface area than do lighter birds. For some species of birds, this relationship can be modeled by , where is the weight of the bird in kilograms, with , and is the surface area of the wings in square meters.     Find and interpret your result in a complete sentence.      What weight corresponds to a surface area of 0.25 square meters? Include units on your answer.       The rate at which an animal's heart beats varies with its weight. Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses. The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).     Weight  Pulse rate                            Create a well-labeled plot of the data in Desmos.      In Desmos, type , (and click the Log Mode box) to find the radical function of best fit. Write it down here.      Calculate the pulse rates of a 60-pound dog and a 2-ton whale.     "
+  "body": " Alometry Examples      Use square root functions in a real world context to model a situation.      What is allometry ? Google it!     In a study of basilisk lizards, a biologist found that there were several relationships between the body mass of the lizard and different characteristics of its body. One such relationship is given in the table.      Body Mass  Leg Length                                         In Desmos, produce a well-labeled graph of the data. Also graph the function , where is the body mass in grams and is the leg length in meters.      How well does the model fit the data?      Estimate the leg length of a basilisk lizard that weighs 50 grams. Include units on your answer.      Estimate the mass of a lizard that has a leg length of 0.03 meters. Include units on your answer.       Heavier birds have larger wings with more surface area than do lighter birds. For some species of birds, this relationship can be modeled by , where is the weight of the bird in kilograms, with , and is the surface area of the wings in square meters.     Find and interpret your result in a complete sentence.      What weight corresponds to a surface area of 0.25 square meters? Include units on your answer.       Alllmetry can be applied to height-weight relationships for humans. The average weight in pounds for men and women can sometimes be estimated by , where is a person's height in inches and a is a constant determined by the sex of the individual     If the average weight of a 68-inch-tall man is 152 pounds, find the value for men.      Find the average weight of a man who is six feet two inches tall. Write your answer in a complete sentence.      If the average weight of a 68-inch-tall woman is 137 pounds, find the average weight of a 70-inch-tall woman. Write your answer in a complete sentence.       The rate at which an animal's heart beats varies with its weight. Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses. The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).     Weight  Pulse rate                            Create a well-labeled plot of the data in Desmos.      In Desmos, type , (and click the Log Mode box) to find the radical function of best fit. Write it down here.      Calculate the pulse rates of a 60-pound dog and a 2-ton whale.     "
 },
 {
   "id": "activities-18-2",
@@ -1411,6 +1411,15 @@ var ptx_lunr_docs = [
   "type": "Question",
   "number": "102",
   "title": "",
+  "body": "  Alllmetry can be applied to height-weight relationships for humans. The average weight in pounds for men and women can sometimes be estimated by , where is a person's height in inches and a is a constant determined by the sex of the individual     If the average weight of a 68-inch-tall man is 152 pounds, find the value for men.      Find the average weight of a man who is six feet two inches tall. Write your answer in a complete sentence.      If the average weight of a 68-inch-tall woman is 137 pounds, find the average weight of a 70-inch-tall woman. Write your answer in a complete sentence.    "
+},
+{
+  "id": "activities-18-7",
+  "level": "2",
+  "url": "activities-18.html#activities-18-7",
+  "type": "Question",
+  "number": "103",
+  "title": "",
   "body": "  The rate at which an animal's heart beats varies with its weight. Smaller animals tend to have faster pulses, whereas larger animals tend to have slower pulses. The table lists average pulse rates in beats per minute (bpm) for animals with various weights in pounds (lb).     Weight  Pulse rate                            Create a well-labeled plot of the data in Desmos.      In Desmos, type , (and click the Log Mode box) to find the radical function of best fit. Write it down here.      Calculate the pulse rates of a 60-pound dog and a 2-ton whale.    "
 },
 {
@@ -1445,7 +1454,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-3",
   "type": "Definition",
-  "number": "104",
+  "number": "105",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1454,7 +1463,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-4",
   "type": "Definition",
-  "number": "105",
+  "number": "106",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1463,7 +1472,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-2.html#LTss-2-5",
   "type": "Definition",
-  "number": "106",
+  "number": "107",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1499,7 +1508,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-3",
   "type": "Definition",
-  "number": "107",
+  "number": "108",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1508,7 +1517,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-4",
   "type": "Definition",
-  "number": "108",
+  "number": "109",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1517,7 +1526,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-3.html#LTss-3-5",
   "type": "Definition",
-  "number": "109",
+  "number": "110",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1553,7 +1562,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-3",
   "type": "Definition",
-  "number": "110",
+  "number": "111",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1562,7 +1571,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-4",
   "type": "Definition",
-  "number": "111",
+  "number": "112",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1571,7 +1580,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-4.html#LTss-4-5",
   "type": "Definition",
-  "number": "112",
+  "number": "113",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1607,7 +1616,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-3",
   "type": "Definition",
-  "number": "113",
+  "number": "114",
   "title": "",
   "body": "  A qualitative graph is a graph that represents the relationship and general trend between two quantities without using specific numerical values or measurements\">   "
 },
@@ -1616,7 +1625,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-4",
   "type": "Definition",
-  "number": "114",
+  "number": "115",
   "title": "",
   "body": "  An independent variable is an input variable whose value can be chosen freely and does not depend on any other variable in the problem or function. It is the variable that you change or manipulate to see how it affects another variable.   "
 },
@@ -1625,7 +1634,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-5.html#LTss-5-5",
   "type": "Definition",
-  "number": "115",
+  "number": "116",
   "title": "",
   "body": "  A dependent variable is the output variable whose value changes in response to, or depends on, the value of the independent variable. It represents the outcome or the result that you are measuring or calculating in a function or problem.   "
 },
@@ -1679,7 +1688,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-5",
   "type": "Table",
-  "number": "116",
+  "number": "117",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1688,7 +1697,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-6.html#LTss-6-6",
   "type": "Table",
-  "number": "120",
+  "number": "121",
   "title": "",
   "body": "     Step 1   A description of the graphic for accessibility     Step 2   A description of the graphic for accessibility      Step 3   A description of the graphic for accessibility        "
 },
@@ -1888,7 +1897,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet",
   "number": "",
   "title": "Week 8 LTs-B",
-  "body": " Week 8 LTs-B     [LT7] Given a linear function, find the inverse symbolically, explain how the domain and range is affected, and evaluate function notation questions.    [LT13] Solve equations and word situations involving exponential, logarithmic, and power functions symbolically and with technology.       To convert a temperature from Fahrenheit to Kelvin, you can follow the following steps:   Subtract 32,    Multiply the result by 5\/9,    Add 273.15 to the result.       Write a function that converts a temperature from Fahrenheit to Kelvin.     Use your function to convert the following temperatures from Fahrenheit to Kelvin: .      Find the inverse of your function. That is, write a function that converts a temperature from Kelvin to Fahrenheit.       A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ?      Solve the following equation for algebraically and graphically:                  "
+  "body": " Week 8 LTs-B     [LT7] Given a linear function, find the inverse symbolically, explain how the domain and range is affected, and evaluate function notation questions.    [LT13] Solve equations and word situations involving exponential, logarithmic, and power functions symbolically and with technology.       To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 7,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Kelvin.     Use your function to convert the following temperatures from Fahrenheit to Kelvin: .      Find the inverse of your function. That is, write a function that converts a temperature from Kelvin to Fahrenheit.       A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ?      Solve the following equation for algebraically and graphically:                  "
 },
 {
   "id": "LTss-12-2",
@@ -1906,7 +1915,7 @@ var ptx_lunr_docs = [
   "type": "Worksheet Exercise",
   "number": "1",
   "title": "",
-  "body": "  To convert a temperature from Fahrenheit to Kelvin, you can follow the following steps:   Subtract 32,    Multiply the result by 5\/9,    Add 273.15 to the result.       Write a function that converts a temperature from Fahrenheit to Kelvin.     Use your function to convert the following temperatures from Fahrenheit to Kelvin: .      Find the inverse of your function. That is, write a function that converts a temperature from Kelvin to Fahrenheit.    "
+  "body": "  To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 7,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Kelvin.     Use your function to convert the following temperatures from Fahrenheit to Kelvin: .      Find the inverse of your function. That is, write a function that converts a temperature from Kelvin to Fahrenheit.    "
 },
 {
   "id": "LTss-12-4",
@@ -2039,7 +2048,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-15.html#LTss-15-3-1-2",
   "type": "Table",
-  "number": "124",
+  "number": "125",
   "title": "",
   "body": "       5  52    6  71    7  83    9  76    10  55    "
 },
@@ -2111,7 +2120,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-16.html#LTss-16-3-1-2",
   "type": "Table",
-  "number": "125",
+  "number": "126",
   "title": "",
   "body": "       5  51    6  71    7  83    9  76    10  54    "
 },
@@ -2183,7 +2192,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-17.html#LTss-17-3-1-2",
   "type": "Table",
-  "number": "126",
+  "number": "127",
   "title": "",
   "body": "       5  50    6  71    7  83    9  76    10  55    "
 },
@@ -2255,7 +2264,7 @@ var ptx_lunr_docs = [
   "level": "2",
   "url": "LTss-18.html#LTss-18-3-1-2",
   "type": "Table",
-  "number": "127",
+  "number": "128",
   "title": "",
   "body": "       5  49    6  71    7  83    9  76    10  56    "
 },
@@ -2303,6 +2312,510 @@ var ptx_lunr_docs = [
   "number": "5",
   "title": "",
   "body": " [LT17] Use your graph to determine how much you need to spend on advertising to achieve the maximum revenue, and how much is that maximum revenue.  "
+},
+{
+  "id": "LTss-19",
+  "level": "1",
+  "url": "LTss-19.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Checkpoint_A",
+  "body": " Final Checkpoint_A   Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use Desmos. You may not use AI to solve any of the problems in their entirety.   Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]        Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2]Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.       The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?       [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .       [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?       [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.       [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.       [LT 9, 10] A bacteria dish starts with 12 bacteria. With optimal temperature, the number of bacteria doubles every 3 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra        [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.       [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .       A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.     [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?      [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $23,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.     "
+},
+{
+  "id": "LTss-19-2-2",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-2-2",
+  "type": "Table",
+  "number": "129",
+  "title": "Grades for each learning target",
+  "body": " Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]    "
+},
+{
+  "id": "LTss-19-3",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2]Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.    "
+},
+{
+  "id": "LTss-19-4",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?    "
+},
+{
+  "id": "LTss-19-5",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .    "
+},
+{
+  "id": "LTss-19-6",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?    "
+},
+{
+  "id": "LTss-19-7",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.    "
+},
+{
+  "id": "LTss-19-8",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-8",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.    "
+},
+{
+  "id": "LTss-19-9",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-9",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  [LT 9, 10] A bacteria dish starts with 12 bacteria. With optimal temperature, the number of bacteria doubles every 3 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra     "
+},
+{
+  "id": "LTss-19-10",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-10",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.    "
+},
+{
+  "id": "LTss-19-11",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-11",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .   "
+},
+{
+  "id": "LTss-19-12",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-12",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "   A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.   "
+},
+{
+  "id": "LTss-19-13",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-13",
+  "type": "Worksheet Exercise",
+  "number": "11",
+  "title": "",
+  "body": " [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?    "
+},
+{
+  "id": "LTss-19-14",
+  "level": "2",
+  "url": "LTss-19.html#LTss-19-14",
+  "type": "Worksheet Exercise",
+  "number": "12",
+  "title": "",
+  "body": " [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $23,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.    "
+},
+{
+  "id": "LTss-20",
+  "level": "1",
+  "url": "LTss-20.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Checkpoint_B",
+  "body": " Final Checkpoint_B   Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use Desmos. You may not use AI to solve any of the problems in their entirety.   Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]        Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2] Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.       The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?       [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .       [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?       [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 150 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.       [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.       [LT 9, 10] A bacteria dish starts with 14 bacteria. With optimal temperature, the number of bacteria doubles every 2 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra        [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.       [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .       A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.     [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?      [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $24,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.     "
+},
+{
+  "id": "LTss-20-2-2",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-2-2",
+  "type": "Table",
+  "number": "132",
+  "title": "Grades for each learning target",
+  "body": " Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]    "
+},
+{
+  "id": "LTss-20-3",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2] Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.    "
+},
+{
+  "id": "LTss-20-4",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?    "
+},
+{
+  "id": "LTss-20-5",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .    "
+},
+{
+  "id": "LTss-20-6",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?    "
+},
+{
+  "id": "LTss-20-7",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 150 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.    "
+},
+{
+  "id": "LTss-20-8",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-8",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.    "
+},
+{
+  "id": "LTss-20-9",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-9",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  [LT 9, 10] A bacteria dish starts with 14 bacteria. With optimal temperature, the number of bacteria doubles every 2 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra     "
+},
+{
+  "id": "LTss-20-10",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-10",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.    "
+},
+{
+  "id": "LTss-20-11",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-11",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .   "
+},
+{
+  "id": "LTss-20-12",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-12",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "   A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.   "
+},
+{
+  "id": "LTss-20-13",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-13",
+  "type": "Worksheet Exercise",
+  "number": "11",
+  "title": "",
+  "body": " [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?    "
+},
+{
+  "id": "LTss-20-14",
+  "level": "2",
+  "url": "LTss-20.html#LTss-20-14",
+  "type": "Worksheet Exercise",
+  "number": "12",
+  "title": "",
+  "body": " [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $24,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.    "
+},
+{
+  "id": "LTss-21",
+  "level": "1",
+  "url": "LTss-21.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Checkpoint_C",
+  "body": " Final Checkpoint_C   Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use Desmos. You may not use AI to solve any of the problems in their entirety.   Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]        Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2]Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.       The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?       [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .       [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?       [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.       [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.       [LT 9, 10] A bacteria dish starts with 12 bacteria. With optimal temperature, the number of bacteria doubles every 3 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra        [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.       [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .       A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.     [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?      [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $23,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.     "
+},
+{
+  "id": "LTss-21-2-2",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-2-2",
+  "type": "Table",
+  "number": "135",
+  "title": "Grades for each learning target",
+  "body": " Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]    "
+},
+{
+  "id": "LTss-21-3",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2]Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.    "
+},
+{
+  "id": "LTss-21-4",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?    "
+},
+{
+  "id": "LTss-21-5",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .    "
+},
+{
+  "id": "LTss-21-6",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?    "
+},
+{
+  "id": "LTss-21-7",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 100 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.    "
+},
+{
+  "id": "LTss-21-8",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-8",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.    "
+},
+{
+  "id": "LTss-21-9",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-9",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  [LT 9, 10] A bacteria dish starts with 12 bacteria. With optimal temperature, the number of bacteria doubles every 3 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra     "
+},
+{
+  "id": "LTss-21-10",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-10",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.    "
+},
+{
+  "id": "LTss-21-11",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-11",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .   "
+},
+{
+  "id": "LTss-21-12",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-12",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "   A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.   "
+},
+{
+  "id": "LTss-21-13",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-13",
+  "type": "Worksheet Exercise",
+  "number": "11",
+  "title": "",
+  "body": " [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?    "
+},
+{
+  "id": "LTss-21-14",
+  "level": "2",
+  "url": "LTss-21.html#LTss-21-14",
+  "type": "Worksheet Exercise",
+  "number": "12",
+  "title": "",
+  "body": " [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $23,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.    "
+},
+{
+  "id": "LTss-22",
+  "level": "1",
+  "url": "LTss-22.html",
+  "type": "Worksheet",
+  "number": "",
+  "title": "Final Checkpoint_D",
+  "body": " Final Checkpoint_D   Attempt the questions that correspond to the learning targets you have not yet mastered. You may use your notes, but you may not use any other resources. Show your work in detail. You may use Desmos. You may not use AI to solve any of the problems in their entirety.   Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]        Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2] Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.       The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?       [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .       [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?       [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 150 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.       [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.       [LT 9, 10] A bacteria dish starts with 14 bacteria. With optimal temperature, the number of bacteria doubles every 2 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra        [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.       [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .       A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.     [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?      [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $24,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.     "
+},
+{
+  "id": "LTss-22-2-2",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-2-2",
+  "type": "Table",
+  "number": "138",
+  "title": "Grades for each learning target",
+  "body": " Grades for each learning target    Learning Target number Grade    LT1: [Functions]    LT2: [Functions]    LT3: [Linear]    LT4: [Linear]    LT5: [Linear]    LT6: [Linear]    LT7: [Linear]    LT8: [Exponential]    LT9:[Exponential]    LT10: [Exponential]    LT11: [Exponential]    LT12: [Exponential]    LT13: [Exponential]    LT14: [Quadratic]    LT15: [Quadratic]    LT16: [Quadratic]    LT17: [Quadratic]    LT18: [Radical]    LT19: [Radical]    "
+},
+{
+  "id": "LTss-22-3",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-3",
+  "type": "Worksheet Exercise",
+  "number": "1",
+  "title": "",
+  "body": "  Maddy and Eli are canoeing down a river. At first they paddle slowly (but steadily) against the stream, then the paddle faster back to the dock with the stream.     [LT2] What two things are being related in this story?      [LT2] Which variable is the dependent variable?      [LT1] Sketch the graph of the story. Be sure to label your axes with the appropriate definitions.    "
+},
+{
+  "id": "LTss-22-4",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-4",
+  "type": "Worksheet Exercise",
+  "number": "2",
+  "title": "",
+  "body": "  The revenue and cost for goods sold by Acme, Inc. can be modeled by the functions , and , where represents the revenue for goods sold in millions of dollars and represents the costs of selling those goods in millions of dollars t years since 1985.     [LT3] Find a new function that will give the gross profit of Acme.      [LT3] What is the slope of ? and what does that number mean in this context?      [LT4] What year can we expect a profit of 5 million dollars?    "
+},
+{
+  "id": "LTss-22-5",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-5",
+  "type": "Worksheet Exercise",
+  "number": "3",
+  "title": "",
+  "body": "  [LT5] Sketch a line through the points , and .     Find the slope of the line.      Find the equation of the line in the slope-intercept form.      Find the equation of the line in the point-slope form.      Find a point on the line where the x-coordinate is 10.      Find a point on the line where the y-coordinate is .    "
+},
+{
+  "id": "LTss-22-6",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-6",
+  "type": "Worksheet Exercise",
+  "number": "4",
+  "title": "",
+  "body": "  [LT6] Bob just graduated from GV and found a job at the big city. He is looking into renting a truck to move his belongings. The first company quoted him a $80 a day and an additional $0.5 per mile driven. The other company quoted him a $150 a day and an additional $0.3 per mile driven.     Write a function for the total cost of renting a truck from each company in terms of the number of days and the number of miles driven.      Determine how many miles can be driven for a given total cost from each company to be the same      If your 200 miles move can be completed in one day, which company would be cheaper?    "
+},
+{
+  "id": "LTss-22-7",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-7",
+  "type": "Worksheet Exercise",
+  "number": "5",
+  "title": "",
+  "body": "  [LT 7] To convert a temperature from Fahrenheit to Pythagorean :   Subtract 5,    Multiply the result by 4,    Add 150 to the result.       Write a function that converts a temperature from Fahrenheit to Pythagorean.     Use your function to convert the following temperatures from Fahrenheit to Pythagorean: .      Find the inverse of your function. That is, write a function that converts a temperature from Pythagorean to Fahrenheit.    "
+},
+{
+  "id": "LTss-22-8",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-8",
+  "type": "Worksheet Exercise",
+  "number": "6",
+  "title": "",
+  "body": "  [LT8] Finish the table below assuming a linear model                                 Complete the table by finding the missing values assuming a linear relationship between and .      Determine the linear equation that relates and based on the completed table.      Write a story that can be modeled by the linear equation\\table you determined. OR create a pattern that fits the linear equation.    "
+},
+{
+  "id": "LTss-22-9",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-9",
+  "type": "Worksheet Exercise",
+  "number": "7",
+  "title": "",
+  "body": "  [LT 9, 10] A bacteria dish starts with 14 bacteria. With optimal temperature, the number of bacteria doubles every 2 hours.    What type of function would best model the bacteria growth over time?    Make a table showing the number of bacteria in the dish over time. Use integer values of time and population . Include four time points (rows).    Write an exponential function that models the number of bacteria in the dish over time. Use the form .    Explain the meaning of the parameters in your exponential function in the context of the fish farm.     Use your exponential function to predict how many months it will take for the number of bacteria to reach 10,000 bacteria. Show your algebra     "
+},
+{
+  "id": "LTss-22-10",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-10",
+  "type": "Worksheet Exercise",
+  "number": "8",
+  "title": "",
+  "body": "  [LT 11, 12] The half-life of a radioactive element is 5000 years. There are 400 grams of this element present now.     Create a well-labeled table with at least three rows of data to show what is going on in this situation. Use integer values of time and population . Include four time points (rows).      Find an equation to model the situation. You may use your table from the previous part and Desmos to help you.      After how many years it will take for the amount of the radioactive element to decrease to 17 grams. Show your work and explain your reasoning.    "
+},
+{
+  "id": "LTss-22-11",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-11",
+  "type": "Worksheet Exercise",
+  "number": "9",
+  "title": "",
+  "body": "  [LT 13] A newborn received a gift from her grandparents. The money was invested in a mutual fund that earns interest compounded monthly. How long will it take for the investment to grow to ? Show all your algebra work .   "
+},
+{
+  "id": "LTss-22-12",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-12",
+  "type": "Worksheet Exercise",
+  "number": "10",
+  "title": "",
+  "body": "   A football is kicked. The height of the football above the ground is recorded at various times. The table represents the relationship between time in seconds and the height of the football above the ground in feet.         0  1    1  36    1.5  51    3  84    6  96    7  84    9  38        [LT14] Use Desmos to find the best fit quadratic regression model for the given data in the Standard form, Vertex form, and Factored form.     [LT14] Use either one of the equations you obtained from the quadratic regression to calculate , and write a sentence to explain what this value means in the context of the problem.    [LT15] Use your graph to identify and explain the meaning of the intercepts, intercepts. Write a sentence to explain what each intercept mean in this context.    [LT16] At what times is the football at a height of 50 feet? Show all your algebra work .    [LT17] Use your graph to determine the maximum height of the football and the time at which it occurs.   "
+},
+{
+  "id": "LTss-22-13",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-13",
+  "type": "Worksheet Exercise",
+  "number": "11",
+  "title": "",
+  "body": " [LT 18] The formula for relating the distance to the horizon and your height is , where is the distance to the horizon in miles, and is your height in feet. Round your answers to the nearest tenth of a mile or foot. Show all your algebra work .   You are standing on the observation deck of a skyscraper, which is 1350 feet above the ground. It is a clear day, and you can see for miles and miles. How far is it to the horizon?     We are building a lighthouse. How tall should it be to be visible from 25 miles away?    "
+},
+{
+  "id": "LTss-22-14",
+  "level": "2",
+  "url": "LTss-22.html#LTss-22-14",
+  "type": "Worksheet Exercise",
+  "number": "12",
+  "title": "",
+  "body": " [LT 19] Suppose the total cost of throwing a graduation party for up to 500 people is $24,000. Assume that you and your roommate attend the party so that at least two people attend the party.    Find a model for the per person cost for this party if people attend the party.      What is the cost per person if 225 people attend? Round to the nearest hundredth.      What is a reasonable domain and range for this model? Write a sentence to explain meaning of the domain and range in this context.    "
 }
 ]
 
